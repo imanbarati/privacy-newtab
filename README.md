@@ -1,6 +1,6 @@
-# Privacy New Tab
+# SI privacy new tab
 
-A clean, private Chrome/Edge new-tab page that brings back the classic experience — **no AI ads, no tracking, no telemetry**.
+A clean, private Chrome/Edge new-tab page that brings back the classic experience — **no AI ads, no tracking, no telemetry**. (Previously published as *Privacy New Tab*.)
 
 Just a clock, a search box, your most-visited sites, and custom quick links. Everything stays on your device.
 
