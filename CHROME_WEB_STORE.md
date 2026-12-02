@@ -1,6 +1,6 @@
 # Chrome Web Store — Submission Guide & Paste-Ready Listing
 
-Use this document while submitting **Privacy New Tab** at  
+Use this document while updating **SI privacy new tab** (previously published as *Privacy New Tab*) at  
 https://chrome.google.com/webstore/devconsole
 
 ---
@@ -8,30 +8,41 @@ https://chrome.google.com/webstore/devconsole
 ## A. One-time setup (before first publish)
 
 1. Go to https://chrome.google.com/webstore/devconsole  
-2. Sign in with the Google account that will own the extension.  
+2. Sign in with the Google account that owns the extension.  
 3. Pay the **one-time $5 USD developer registration fee** if you have not already.  
 4. Accept the Developer Agreement.
 
 ---
 
-## B. Prepare the ZIP to upload
+## B. Prepare the ZIP to upload (update to the existing item)
 
-From the project folder (the folder that contains `manifest.json` at its root — **not** a parent folder):
+This is an **update to the existing listing** — do **not** create a new item.
 
-```bash
-cd privacy-newtab
-zip -r ../privacy-newtab-1.0.1.zip . -x "*.git*" -x "*DS_Store*"
-```
+1. Generate the icon PNGs (they are not kept in git):
+
+   ```bash
+   pip install pillow
+   python3 icons/generate_icons.py
+   ```
+
+2. From the project folder (the folder that contains `manifest.json` at its root), pack only the runtime files (no development or repo files):
+
+   ```bash
+   cd privacy-newtab
+   zip ../si-privacy-newtab-1.0.2.zip \
+     manifest.json newtab.html newtab.js styles.css PRIVACY.md LICENSE \
+     icons/icon16.png icons/icon32.png icons/icon48.png icons/icon128.png
+   ```
 
 **Critical:** `manifest.json` must be at the **root** of the ZIP, not inside a subfolder.
 
 ---
 
-## C. Create the item in the dashboard
+## C. Update the existing item in the dashboard
 
-1. Developer Dashboard → **New item**  
-2. Upload the ZIP.  
-3. After upload succeeds, fill every tab below.
+1. Developer Dashboard → open the existing item → **Package** tab  
+2. Upload the new ZIP.  
+3. Bump check: the ZIP `manifest.json` version must be **higher** than the published version (this update is `1.0.2`).  
 
 ---
 
@@ -39,7 +50,7 @@ zip -r ../privacy-newtab-1.0.1.zip . -x "*.git*" -x "*DS_Store*"
 
 ### Product name
 ```
-Privacy New Tab
+SI privacy new tab
 ```
 
 ### Summary (short description — max 132 characters)
@@ -49,7 +60,7 @@ Clean private new tab: clock, search, top sites & quick links. No AI ads, no tra
 
 ### Detailed description
 ```
-Privacy New Tab restores a simple, classic new-tab page — without AI suggestions, sponsored content, or tracking.
+SI privacy new tab restores a simple, classic new-tab page — without AI suggestions, sponsored content, or tracking.
 
 WHAT YOU GET
 • Live clock and date
@@ -135,4 +146,5 @@ https://raw.githubusercontent.com/imanbarati/privacy-newtab/main/PRIVACY.md
 
 ## G. Submit
 
-Visibility: Public · Pricing: Free · Submit for review.
+Visibility: Public · Pricing: Free · Submit for review.  
+Google reviews and releases the update — do not treat it as published until the review completes.

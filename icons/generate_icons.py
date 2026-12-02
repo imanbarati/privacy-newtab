@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the SI monogram extension icons (16/32/48/128 px PNG) and the
-blank (fully transparent) new-tab favicon.
+"""Generate the SI monogram extension icons (16/32/48/128 px PNG).
 
 Run from anywhere; output goes next to this script (icons/).
 
@@ -77,10 +76,6 @@ def main():
     for size in (16, 32, 48, 128):
         make_si_icon(size)
         print(f"wrote icon{size}.png")
-
-    # blank favicon: fully transparent 1x1 PNG
-    Image.new("RGBA", (1, 1), (0, 0, 0, 0)).save(OUT / "favicon.png", "PNG")
-    print("wrote favicon.png")
 
 
 if __name__ == "__main__":

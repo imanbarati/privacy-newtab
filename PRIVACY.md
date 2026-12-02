@@ -1,7 +1,7 @@
-# Privacy Policy — Privacy New Tab
+# Privacy Policy — SI privacy new tab
 
 **Effective date:** October 30, 2026  
-**Last updated:** October 30, 2026
+**Last updated:** December 2, 2026
 
 ## Developer contact
 
@@ -12,7 +12,7 @@ https://github.com/imanbarati/privacy-newtab/issues
 
 ## Summary
 
-Privacy New Tab does **not** collect, transmit, sell, or share personal data with any third party.  
+SI privacy new tab does **not** collect, transmit, sell, or share personal data with any third party.  
 There is no account system, no analytics, no advertising, and no remote backend controlled by the developer.
 
 ## Single purpose
@@ -44,7 +44,7 @@ We do **not** collect: browsing history, cookies, IP address, device identifiers
 ## Permissions explained
 
 | Permission | Justification |
-|------------|----------------|
+|------------|---------------|
 | `storage` | Save your settings and quick links locally |
 | `topSites` | Show Chrome’s most-visited sites on the new tab |
 | `favicon` | Display site icons from Chrome’s own cache |
